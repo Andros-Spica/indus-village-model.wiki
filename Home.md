@@ -4,7 +4,9 @@ This repository holds a collection of files associated with the Indus Village mo
 
 The overall design of the Indus Village model is as follows:
 
-![diagrams/00-OverallDesign.png](diagrams/00-OverallDesign.png)
+[[https://github.com/Andros-Spica/indus-village-model/blob/master/diagrams/00-OverallDesign.png | width=400px | alt=Overall design]]
+
+[Link to file](https://https://github.com/Andros-Spica/indus-village-model/blob/master/diagrams/00-OverallDesign.png)
 
 ## Submodels and integrated versions
 
