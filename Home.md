@@ -21,7 +21,7 @@ The overall design of the Indus Village model is as follows:
     2. _**Weather model with spatial diversity**_  
         (design: ✅ , implementation: ✅ , documentation: ✅🔛)  
 
-2. **Soil Water Balance model**   
+2. [**Soil Water Balance model**](https://github.com/Andros-Spica/indus-village-model/wiki/Soil-Water-Balance-model)   
 (already integrated with Weather model)  
     1. _**Base version**_  
         (design: ✅ | implementation: ✅ | documentation: ✅🔛)  
