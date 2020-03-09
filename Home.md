@@ -42,7 +42,7 @@ The overall design of the Indus Village model is as follows:
 
 ---
 
-I1. **Integrated Land Unit model**: Weather, Soil Water Balance, and Land models  
+I1. [**Integrated Land Unit model**: Weather, Soil Water Balance, and Land models](https://github.com/Andros-Spica/indus-village-model/wiki/I1.-Land-Unit-model)  
         (design: ✅🔛 | implementation: ✏️ | documentation: ✏️)  
 
 ---
@@ -56,7 +56,7 @@ I1. **Integrated Land Unit model**: Weather, Soil Water Balance, and Land models
 
 ---
 
-I2. **Integrated Land-Crop model**: Weather, Soil Water Balance, Land, and Crop models  
+I2. [**Integrated Land-Crop model**: Weather, Soil Water Balance, Land, and Crop models](https://github.com/Andros-Spica/indus-village-model/wiki/I1.-Land-Crop-model)  
         (design: ✅🔛 | implementation: ✏️ | documentation: ✏️)
 
 ---
@@ -71,28 +71,28 @@ I2. **Integrated Land-Crop model**: Weather, Soil Water Balance, Land, and Crop 
     2. _**Food Storage model with local exchange mechanism**_  
         (design: ✅🔛 | implementation: ✅🔛 | documentation: ✅🔛)  
 
-7. [**Nutrition model**]()
+7. [**Nutrition model**](https://github.com/Andros-Spica/indus-village-model/wiki/7.-Nutrition-model)
     1. _**Base version**_  
         (design: ✅🔛 | implementation: ⬜️ | documentation: ⬜️)  
 
 ---
 
-I3. **Integrated Household economy model**: household demography, food storage, and nutrition models  
+I3. [**Integrated Household Economy model**: household demography, food storage, and nutrition models](https://github.com/Andros-Spica/indus-village-model/wiki/I3.-Household-Economy-model)  
         (design: ✅🔛 | implementation: ⬜️ | documentation: ⬜️)  
 
 ---
 
 ---
 
-I4. **Integrated Land-Household economy model**: integrated land unit and household economy models  
+I4. [**Integrated Land-Household Economy model**: integrated Land Unit and Household Economy models](https://github.com/Andros-Spica/indus-village-model/wiki/I4.-Land-Household-Economy-model)  
         (design: ✅🔛 | implementation: ⬜️ | documentation: ⬜️)  
 
 ---
 
-8. [**Household position model**]()  
+8. [**Household position model**](https://github.com/Andros-Spica/indus-village-model/wiki/8.-Household-position-model)  
     1. _**Base version**_  
         (design: ✅🔛 | implementation: ⬜️ | documentation: ⬜️)  
 
-9. [**Exchange model**]()  
+9. [**Exchange model**](https://github.com/Andros-Spica/indus-village-model/wiki/9.-Exchange-model)  
     1. _**Base version**_  
         (design: ✅🔛 | implementation: ⬜️ | documentation: ⬜️)  
