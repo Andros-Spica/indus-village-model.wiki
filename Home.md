@@ -28,7 +28,7 @@ The overall design of the Indus Village model is as follows:
     2. _**Soil Water Balance model with spatial diversity**_  
         (design: ✅ | implementation: ✅ | documentation: ✅🔛)  
 
-3. **Land model**  
+3. [**Land model**](https://github.com/Andros-Spica/indus-village-model/wiki/3.-Land-model)  
     1. _**Base version**_ (only elevation)  
         (design: ✅ | implementation: ✅ | documentation: ✏️)  
     2. _**Land model with flow directions**_  
@@ -47,7 +47,7 @@ I1. **Integrated Land Unit model**: Weather, Soil Water Balance, and Land models
 
 ---
 
-4. **Crop model**   
+4. [**Crop model**](https://github.com/Andros-Spica/indus-village-model/wiki/4.-Crop-model)   
 (already integrated with Weather and Soil Water Balance models)  
     1. _**Base version**_  
         (design: ✅🔛 | implementation: ✅🔛 | documentation: ✅🔛)  
@@ -61,17 +61,17 @@ I2. **Integrated Land-Crop model**: Weather, Soil Water Balance, Land, and Crop 
 
 ---
 
-5. **Household Demography model**
+5. [**Household Demography model**](https://github.com/Andros-Spica/indus-village-model/wiki/5.-Household-Demography-model)
     1. _**Base version**_  
         (design: ✅🔛 | implementation: ✅🔛 | documentation: ✅🔛)  
 
-6. **Food Storage model**
+6. [**Food Storage model**](https://github.com/Andros-Spica/indus-village-model/wiki/6.-Food-Storage-model)
     1. _**Base version**_  
         (design: ✅ | implementation: ✅ | documentation: ✅🔛)  
     2. _**Food Storage model with local exchange mechanism**_  
         (design: ✅🔛 | implementation: ✅🔛 | documentation: ✅🔛)  
 
-7. **Nutrition model**
+7. [**Nutrition model**]()
     1. _**Base version**_  
         (design: ✅🔛 | implementation: ⬜️ | documentation: ⬜️)  
 
@@ -89,10 +89,10 @@ I4. **Integrated Land-Household economy model**: integrated land unit and househ
 
 ---
 
-8. **Household position model**  
+8. [**Household position model**]()  
     1. _**Base version**_  
         (design: ✅🔛 | implementation: ⬜️ | documentation: ⬜️)  
 
-9. **Exchange model**  
+9. [**Exchange model**]()  
     1. _**Base version**_  
         (design: ✅🔛 | implementation: ⬜️ | documentation: ⬜️)  
