@@ -42,7 +42,7 @@ The overall design of the Indus Village model is as follows:
 
 ---
 
-I1. [**Integrated Land Unit model**: Weather, Soil Water Balance, and Land models](https://github.com/Andros-Spica/indus-village-model/wiki/I1.-Land-Unit-model)  
+I1. [**Integrated Land Unit model**: Weather, Soil Water Balance, and Land models](https://github.com/Andros-Spica/indus-village-model/wiki/I1.-Integrated-Land-Unit-model)  
         (design: ✅🔛 | implementation: ✏️ | documentation: ✏️)  
 
 ---
@@ -56,7 +56,7 @@ I1. [**Integrated Land Unit model**: Weather, Soil Water Balance, and Land model
 
 ---
 
-I2. [**Integrated Land-Crop model**: Weather, Soil Water Balance, Land, and Crop models](https://github.com/Andros-Spica/indus-village-model/wiki/I1.-Land-Crop-model)  
+I2. [**Integrated Land-Crop model**: Weather, Soil Water Balance, Land, and Crop models](https://github.com/Andros-Spica/indus-village-model/wiki/I1.-Integrated-Land-Crop-model)  
         (design: ✅🔛 | implementation: ✏️ | documentation: ✏️)
 
 ---
@@ -77,14 +77,14 @@ I2. [**Integrated Land-Crop model**: Weather, Soil Water Balance, Land, and Crop
 
 ---
 
-I3. [**Integrated Household Economy model**: household demography, food storage, and nutrition models](https://github.com/Andros-Spica/indus-village-model/wiki/I3.-Household-Economy-model)  
+I3. [**Integrated Household Economy model**: household demography, food storage, and nutrition models](https://github.com/Andros-Spica/indus-village-model/wiki/I3.-Integrated-Household-Economy-model)  
         (design: ✅🔛 | implementation: ⬜️ | documentation: ⬜️)  
 
 ---
 
 ---
 
-I4. [**Integrated Land-Household Economy model**: integrated Land Unit and Household Economy models](https://github.com/Andros-Spica/indus-village-model/wiki/I4.-Land-Household-Economy-model)  
+I4. [**Integrated Land-Household Economy model**: integrated Land Unit and Household Economy models](https://github.com/Andros-Spica/indus-village-model/wiki/I4.-Integrated-Land-Household-Economy-model)  
         (design: ✅🔛 | implementation: ⬜️ | documentation: ⬜️)  
 
 ---
