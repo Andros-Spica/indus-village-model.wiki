@@ -47,7 +47,8 @@ I1. **Integrated Land Unit model**: Weather, Soil Water Balance, and Land models
 
 ---
 
-4. **Crop model**
+4. **Crop model**   
+(already integrated with Weather and Soil Water Balance models)  
     1. _**Base version**_  
         (design: ✅🔛 | implementation: ✅🔛 | documentation: ✅🔛)  
     2. _**Crop model with spatial diversity**_  
