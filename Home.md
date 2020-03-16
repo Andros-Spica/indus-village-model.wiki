@@ -15,13 +15,13 @@ The overall design of the Indus Village model is as follows:
 > ✅ = completed (🔛 if still open for development)  
 > ✏️ = under development  
 
-1. [**Weather model**](https://github.com/Andros-Spica/indus-village-model/wiki/Weather-model)
+1. [**Weather model**](https://github.com/Andros-Spica/indus-village-model/wiki/1.-Weather-model)
     1. _**Base version**_  
         (design: ✅ , implementation: ✅ , documentation: ✅🔛)  
     2. _**Weather model with spatial diversity**_  
         (design: ✅ , implementation: ✅ , documentation: ✅🔛)  
 
-2. [**Soil Water Balance model**](https://github.com/Andros-Spica/indus-village-model/wiki/Soil-Water-Balance-model)   
+2. [**Soil Water Balance model**](https://github.com/Andros-Spica/indus-village-model/wiki/2.-Soil-Water-Balance-model)   
 (already integrated with Weather model)  
     1. _**Base version**_  
         (design: ✅ | implementation: ✅ | documentation: ✅🔛)  
