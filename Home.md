@@ -30,15 +30,15 @@ The overall design of the Indus Village model is as follows:
 
 3. [**Land model**](https://github.com/Andros-Spica/indus-village-model/wiki/3.-Land-model)  
     1. _**Base version**_ (only elevation)  
-        (design: ✅ | implementation: ✅ | documentation: ✏️)  
+        (design: ✅ | implementation: ✅ | documentation: ✅🔛)  
     2. _**Land model with flow directions**_  
-        (design: ✅ | implementation: ✅ | documentation: ✏️)  
+        (design: ✅ | implementation: ✅ | documentation: ✅🔛)  
     3. _**Land model with flow accumulations**_  
-        (design: ✅ | implementation: ✅ | documentation: ✏️)  
+        (design: ✅ | implementation: ✅ | documentation: ✅🔛)  
     4. _**Land model with soil properties**_  
-        (design: ✅ | implementation: ✅🔛 | documentation: ✏️)  
+        (design: ✅ | implementation: ✅🔛 | documentation: ✅🔛)  
     5. _**Land model with initial ecological communities**_  
-        (design: ✏️ | implementation: ✏️  | documentation: ✏️)   
+        (design: ✅ | implementation: ✅🔛  | documentation: ✏️)   
 
 ---
 
