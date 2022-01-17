@@ -12,6 +12,12 @@ The overall design of the Indus Village model is as follows:
 
 [Link to file](https://https://github.com/Andros-Spica/indus-village-model/blob/master/diagrams/00-OverallDesign.png)
 
+## Road map of development and integration of submodels
+
+[[https://github.com/Andros-Spica/indus-village-model/blob/master/diagrams/RoadMapSoFar_2021-05.png | alt=Overall design]]
+
+(consolidated by Jan 2022) | [Link to file](https://https://github.com/Andros-Spica/indus-village-model/blob/master/diagrams/RoadMapSoFar_2021-05.png)
+
 ## Submodels and integrated versions
 
 > **Task management legend**:  
