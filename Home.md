@@ -112,3 +112,7 @@ I4. [**Integrated Land-Household Economy model**: integrated Land Unit and House
 9. [**Exchange model**](https://github.com/Andros-Spica/indus-village-model/wiki/9.-Exchange-model)  
     1. _**Base version**_  
         (design: ✅🔛 | implementation: ⬜️ | documentation: ⬜️)  
+
+## Related publications
+
+> Angourakis, A., Bates, J., Baudouin, J.-P., Giesche, A., Ustunkaya, M. C., Wright, N., Singh, R. N., & Petrie, C. A. (2020). How to ‘downsize’ a complex society: An agent-based modelling approach to assess the resilience of Indus Civilisation settlements to past climate change. Environmental Research Letters, 15(11), 115004. https://doi.org/10.1088/1748-9326/abacf9
