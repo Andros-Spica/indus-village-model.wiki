@@ -1,6 +1,10 @@
+This repository holds a collection of files associated with the Indus Village model, including separate modules implementations, demonstrations, tests, and pseudo-code diagrams.
+
 ## What is the Indus Village model?
 
-This repository holds a collection of files associated with the Indus Village model, including separate modules implementations, demonstrations, tests, and pseudo-code diagrams.
+UNDER CONSTRUCTION
+
+## Overall design
 
 The overall design of the Indus Village model is as follows:
 
